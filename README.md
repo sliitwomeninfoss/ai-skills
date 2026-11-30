@@ -15,7 +15,9 @@ AI_skills/
 ├── claude/
 │   ├── README.md
 │   └── skills/
-│       └── issue-to-pr/
+│       ├── issue-to-pr/
+│       │   └── SKILL.md
+│       └── summarize-meeting/
 │           └── SKILL.md
 ├── antigravity/
 │   ├── README.md
