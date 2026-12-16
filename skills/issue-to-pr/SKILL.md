@@ -1,6 +1,6 @@
 ---
 name: issue-to-pr
-description: Turn a single, clear issue into a Git branch, small commits, and a pull request description ready for review.
+description: Turn a single, clear issue into a Git branch, small commits, and a pull request description ready for review. Use when someone shares a bug report or feature request and asks you to fix or build it.
 ---
 
 # Issue to Pull Request
