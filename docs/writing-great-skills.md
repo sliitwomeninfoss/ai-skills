@@ -18,13 +18,24 @@ Keep the first two separate from the steps. A reader should be able to decide wh
 
 ---
 
+## The Description Matters Most
+
+An agent sees only the `name` and `description` of every installed skill. It reads the rest of `SKILL.md` only after it decides the skill fits. So the description must say both what the skill does and when to use it, in words a person would actually type.
+
+| Weak | Strong |
+|---|---|
+| `Helps with meetings.` | `Turn meeting notes or a transcript into a summary with decisions, action items, and open questions. Use when someone shares raw meeting notes and wants a recap.` |
+
+---
+
 ## Do
 
+- Write for any agent. Do not assume one tool's commands or features unless the step says so.
 - Start each step with an action word: "Create a folder", not "A folder should be created".
 - Give each step a check, so you know it worked.
 - Say when to stop and ask a person.
 - Include one real example.
-- Link to guides in `shared/` instead of copying them.
+- Put long reference material in extra files next to `SKILL.md` (for example `references/`) and link to them, so the main file stays short.
 
 ## Do Not
 
@@ -54,4 +65,5 @@ Keep the first two separate from the steps. A reader should be able to decide wh
 - Every step has a check.
 - The rules cover anything that cannot be undone.
 - The example matches the steps.
-- The skill is listed in its AI folder's `README.md`.
+- The skill is listed in the **Skills** table in the main `README.md`.
+- You have tried it in at least one agent.
