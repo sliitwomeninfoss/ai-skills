@@ -1,0 +1,37 @@
+name: Skill request
+description: Propose a new skill for someone to build
+title: "Skill: <skill-name>"
+labels: ["skill-request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      description: Lowercase words joined by dashes.
+      placeholder: good-first-issue-writer
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the skill do?
+      description: Two to four sentences on the task and the result it produces.
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When should an agent use it?
+      description: Real situations or phrases that should trigger it, and when it should not be used.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A realistic input and what a good result looks like. Link to a real issue or PR if you can.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for whoever builds it
+      description: Repos it applies to, existing skills to learn from, risky steps that need a "stop and ask" rule.
