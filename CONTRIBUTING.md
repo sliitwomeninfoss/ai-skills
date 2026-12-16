@@ -1,48 +1,42 @@
 # Contributing
 
-There are two ways to contribute. Both use [`templates/SKILL_TEMPLATE.md`](templates/SKILL_TEMPLATE.md).
+Every skill lives in its own folder under `skills/` and works with any AI agent. There are no per-tool folders.
 
 ---
 
-## Path A: Add a skill to an existing AI
+## Add a skill
 
-1. Open the AI's `skills/` folder, for example `claude/skills/`.
-2. Create a new folder named after the skill, for example `summarize-meeting`.
-3. Copy `templates/SKILL_TEMPLATE.md` into that folder and rename it `SKILL.md`.
-4. Fill in each section and delete the placeholder text.
-5. Add the skill to the list in that AI's `README.md`.
+1. **Pick or open an issue.** Look for issues labelled `skill-request`, or open one with the "Skill request" template. Comment on it so others know you are working on it.
+2. **Create a branch.** For example `skill/good-first-issue-writer`.
+3. **Create the folder.** Make `skills/<skill-name>/` and copy [`templates/SKILL_TEMPLATE.md`](templates/SKILL_TEMPLATE.md) into it as `SKILL.md`.
+4. **Fill in each section** and delete the placeholder text. Read [`docs/writing-great-skills.md`](docs/writing-great-skills.md) first.
+5. **Try it.** Install your skill in at least one agent and run it on a real task. Say which agent you tested it with in your pull request.
+6. **List it** in the **Skills** table in [`README.md`](README.md).
+7. **Open a pull request** that says `Closes #<issue number>`.
 
 ```text
-claude/
-└── skills/
-    └── summarize-meeting/
-        └── SKILL.md
+skills/
+└── summarize-meeting/
+    └── SKILL.md
 ```
+
+A skill can include extra files next to `SKILL.md`, such as `scripts/`, `references/` or `assets/`. Link to them from `SKILL.md` with a relative path.
 
 ---
 
-## Path B: Add a new AI tool
-
-1. Create a new top-level folder named after the tool, for example `cursor/` or `gemini/`.
-2. Inside it, add a `README.md` with one or two lines about the tool.
-3. Inside it, add an empty `skills/` folder.
-4. Add skills the same way as Path A.
-5. Add the new folder to the **Folders** table in the main [`README.md`](README.md).
-
-```text
-gemini/
-├── README.md
-└── skills/
-```
-
----
-
-## Naming Tips
+## Rules for a skill
 
 | Item | Rule | Example |
 |---|---|---|
-| AI folder | lowercase | `gemini/` |
-| Skill folder | lowercase words joined by dashes | `summarize-meeting/` |
-| Skill file | always `SKILL.md` | `SKILL.md` |
+| Folder name | lowercase words joined by dashes | `summarize-meeting/` |
+| `name` in frontmatter | exactly the same as the folder name | `name: summarize-meeting` |
+| `description` | what it does **and** when to use it ("Use when...") | see any skill in `skills/` |
+| File name | always `SKILL.md` | `SKILL.md` |
 
-If a guide applies to every AI tool, put it in `shared/guides/` instead of an AI folder.
+Keep skills tool-agnostic. If a step only works in one agent, say so in that step instead of making a separate copy of the skill.
+
+---
+
+## Using AI to write a skill
+
+You can, but say so in your pull request, and read every line before you submit it. You are responsible for what it says.
