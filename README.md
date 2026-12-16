@@ -1,64 +1,59 @@
 # AI Skills
 
-A shared library of step-by-step skills for the AI tools our team uses. Each skill is one Markdown file that explains what a task is, when to use it, and exactly how to do it.
+Reusable skills for AI coding agents, made by and for SLIIT Women in FOSS.
+
+A skill is a folder with one `SKILL.md` file that tells an agent what a task is, when to do it, and exactly how. Skills here follow the open [Agent Skills](https://agentskills.io) format, so the same skill works in Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Antigravity, OpenCode and any other agent that reads `SKILL.md`.
+
+---
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [`issue-to-pr`](skills/issue-to-pr/SKILL.md) | Turns a clear issue into a branch, small commits, and a pull request description |
+| [`summarize-meeting`](skills/summarize-meeting/SKILL.md) | Turns meeting notes into a summary with decisions, action items, and open questions |
+| [`write-unit-tests`](skills/write-unit-tests/SKILL.md) | Adds focused unit tests for existing code using the project's current test setup |
+
+Want a skill that is not here yet? Check the [open skill requests](https://github.com/sliitwomeninfoss/ai-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request) or open a new one.
+
+---
+
+## Install
+
+**With the skills CLI (any agent):**
+
+```bash
+# all skills, into the current project
+npx skills add sliitwomeninfoss/ai-skills
+
+# just one skill
+npx skills add sliitwomeninfoss/ai-skills --skill issue-to-pr
+```
+
+The CLI detects which agents you have installed and puts the skills where each one looks for them.
+
+**By hand:** copy a folder from `skills/` into your agent's skills folder, for example `.claude/skills/` for Claude Code. Check your agent's docs for where it reads skills from.
 
 ---
 
 ## Folder Structure
 
 ```text
-AI_skills/
+ai-skills/
 ├── README.md
 ├── CONTRIBUTING.md
+├── AGENTS.md              instructions for agents working on this repo
+├── skills/                one folder per skill
+│   └── <skill-name>/
+│       └── SKILL.md
 ├── templates/
-│   └── SKILL_TEMPLATE.md
-├── claude/
-│   ├── README.md
-│   └── skills/
-│       ├── issue-to-pr/
-│       │   └── SKILL.md
-│       └── summarize-meeting/
-│           └── SKILL.md
-├── antigravity/
-│   ├── README.md
-│   └── skills/
-│       └── write-unit-tests/
-│           └── SKILL.md
-└── shared/
-    ├── README.md
-    └── guides/
-        └── writing-great-skills.md
+│   └── SKILL_TEMPLATE.md  the starting point for every new skill
+└── docs/
+    └── writing-great-skills.md
 ```
 
 ---
 
-## Folders
+## Contributing
 
-| Folder | What it holds |
-|---|---|
-| [`claude/`](claude/README.md) | Skills for Claude |
-| [`antigravity/`](antigravity/README.md) | Skills for Antigravity |
-| [`shared/`](shared/README.md) | Guides that apply to every AI tool |
-| [`templates/`](templates/SKILL_TEMPLATE.md) | The template every new skill starts from |
-
----
-
-## How to Contribute
-
-Every skill starts from [`templates/SKILL_TEMPLATE.md`](templates/SKILL_TEMPLATE.md).
-
-### Path A: Add a skill to an existing AI
-
-1. Open the AI's `skills/` folder, for example `claude/skills/`.
-2. Create a new folder named after the skill, for example `summarize-meeting`.
-3. Copy `templates/SKILL_TEMPLATE.md` into that folder and rename it `SKILL.md`.
-4. Fill in each section.
-
-### Path B: Add a new AI tool
-
-1. Create a new top-level folder named after the tool, for example `cursor/` or `gemini/`.
-2. Inside it, add a short `README.md` and an empty `skills/` folder.
-3. Add skills to it the same way as Path A.
-4. Add the new folder to the **Folders** table above.
-
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for a few naming tips.
+Pick an issue labelled [`skill-request`](https://github.com/sliitwomeninfoss/ai-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request), or propose your own. See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the steps.
