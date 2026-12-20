@@ -12,6 +12,7 @@ A skill is a folder with one `SKILL.md` file that tells an agent what a task is,
 |---|---|
 | [`grill-before-coding`](skills/grill-before-coding/SKILL.md) | Clarifies requirements, edge cases, files, and done criteria with focused questions before coding |
 | [`issue-to-pr`](skills/issue-to-pr/SKILL.md) | Turns a clear issue into a branch, small commits, and a pull request description |
+| [`explain-this-repo`](skills/explain-this-repo/SKILL.md) | Gives a new contributor a short, evidence-based tour of a repository and where to start |
 | [`summarize-meeting`](skills/summarize-meeting/SKILL.md) | Turns meeting notes into a summary with decisions, action items, and open questions |
 | [`write-unit-tests`](skills/write-unit-tests/SKILL.md) | Adds focused unit tests for existing code using the project's current test setup |
 
