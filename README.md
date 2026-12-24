@@ -14,6 +14,7 @@ A skill is a folder with one `SKILL.md` file that tells an agent what a task is,
 | [`issue-to-pr`](skills/issue-to-pr/SKILL.md) | Turns a clear issue into a branch, small commits, and a pull request description |
 | [`summarize-meeting`](skills/summarize-meeting/SKILL.md) | Turns meeting notes into a summary with decisions, action items, and open questions |
 | [`write-unit-tests`](skills/write-unit-tests/SKILL.md) | Adds focused unit tests for existing code using the project's current test setup |
+| [`add-past-event`](skills/add-past-event/SKILL.md) | Adds a finished event or new poster to the sliitwif Past Events section and prepares a pull request |
 
 Want a skill that is not here yet? Check the [open skill requests](https://github.com/sliitwomeninfoss/ai-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request) or open a new one.
 
