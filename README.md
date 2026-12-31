@@ -19,6 +19,7 @@ A skill is a folder with one `SKILL.md` file that tells an agent what a task is,
 | [`add-past-event`](skills/add-past-event/SKILL.md) | Adds a finished event or new poster to the sliitwif Past Events section and prepares a pull request |
 | [`release-notes`](skills/release-notes/SKILL.md) | Writes plain-language release notes from merged pull requests and credits contributors |
 | [`good-first-issue-writer`](skills/good-first-issue-writer/SKILL.md) | Turns a rough idea or bug note into a beginner-friendly GitHub issue with verified file paths and hints |
+| [`secrets-and-security-check`](skills/secrets-and-security-check/SKILL.md) | Checks staged changes or a branch for exposed secrets, risky dependencies, and unsafe patterns before pushing |
 
 Want a skill that is not here yet? Check the [open skill requests](https://github.com/sliitwomeninfoss/ai-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request) or open a new one.
 
